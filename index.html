@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A Little Surprise 💌</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #f3d6e8, #f7efe9);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5a2d4a;
+}
+
+.screen {
+    text-align: center;
+    max-width: 650px;
+    padding: 25px;
+}
+
+h2, h3 {
+    color: #6a2c5f;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #b57fb3;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8f4e88;
+}
+
+/* Envelope */
+.envelope {
+    width: 230px;
+    height: 150px;
+    background: #d9a7c7;
+    position: relative;
+    cursor: pointer;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    margin: auto;
+}
+
+.envelope:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 115px solid transparent;
+    border-right: 115px solid transparent;
+    border-top: 75px solid #c88db3;
+}
+
+.heart {
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 32px;
+}
+
+/* Letter (hidden inside envelope) */
+.letter {
+    width: 200px;
+    height: 120px;
+    background: #fff7f2;
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 6px;
+    color: #6a2c5f;
+    font-size: 14px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Paper */
+.paper {
+    background: #fffdf9;
+    padding: 30px;
+    border-radius: 10px;
+    color: #4a2c3a;
+    line-height: 1.7;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    animation: unfold 0.6s ease-out;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+@keyframes unfold {
+    from { transform: scaleY(0.1); opacity: 0; }
+    to { transform: scaleY(1); opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO SCREEN -->
+<div class="screen" id="intro">
+    <h2>💌 HEY YOU</h2>
+    <p>
+        CHUTIYA INSTAGRAM WASN'T LETTING ME SEND THE WHOLE PARAGRAPH AND SINCE YOU LOVE
+        LONGGGGGGGG PARAGRAPHS I HAD TO SEND IT IN ONE GO SO HERE YOU GO MY BABY
+        A LITTLE SURPRISE FROM YOUR NERD-
+    </p>
+    <button onclick="showEnvelope()">CONTINUE</button>
+</div>
+
+<!-- ENVELOPE SCREEN -->
+<div class="screen" id="envelopeScreen" style="display:none;">
+    <div class="envelope" onclick="showLetter()">
+        <div class="heart">❤️</div>
+
+        <div class="letter" id="letter" onclick="showPaper(event)">
+            CLICK ME ✉️
+        </div>
+    </div>
+</div>
+
+<!-- PAPER SCREEN -->
+<div class="screen" id="paperScreen" style="display:none;">
+    <div class="paper">
+        <h3>FOR YOU 💖</h3>
+
+        <!-- MAIN PARAGRAPH -->
+        <p>
+            TODAY MARKS ONE FULL YEAR OF US, AND HONESTLY IT STILL FEELS UNREAL SAYING THAT OUT LOUD, BECAUSE THIS ONE YEAR HAS BEEN FULL OF LOVE, GROWTH, LAUGHTER(LAUGHTER WHICH I FELL FOR OFC), SILENCE, LITTLE ARGUMENTS(WHICH THEN TURNED IN BIG FIGHTS SOMETIMES BUT THOSE ARGUMENTS WERE STILL BIGGER THAN YOU CUZ YOU MA LIL BABY YK “MINIATURE VERSION OF HOOMAN” YASSSSSSSSSS), BIG UNDERSTANDING(INTERLINKED MUAHAHA), AND COUNTLESS MOMENTS THAT I’LL ALWAYS HOLD CLOSE. FROM RANDOM LATE-NIGHT TALKS(TRUST ME THOSE LATE NIGHT TALKS WERE A MAJOR PART OF US GETTING CLOSE) TO THOSE CUTE SMILES(YOU SMILE AND EVERY ACHE AND PAIN VANISHES LIKE MAGIC ISTG) THAT FIXED MY WORST DAYS WITHOUT EVEN TRYING, FROM STANDING BY EACH OTHER WHEN LIFE GOT HEAVY TO CELEBRATING THE SMALLEST HAPPINESS LIKE IT MEANT EVERYTHING, THIS YEAR WITH YOU HAS SHOWN ME WHAT REAL TOGETHERNESS ACTUALLY FEELS LIKE. YOU WALKED INTO MY LIFE AND EVERYTHING JUST SHIFTED, JAISE YOU WOULD SAY IT- OH SORRY I AAPNE KAHA THA KABHI KUCH KHUD BHI BOL LIYA KAR SO “JAISE ZINDAGI KO EK ZINDAGI MIL GAYI HO, JO MAI ABTAK THA ADHURA AB PURA HOGAYA HU” AND SUDDENLY EVEN NORMAL DAYS(NO DAY IS NORMAL SINCE YOU’RE MY WIFEY DUH-)  STARTED FEELING SPECIAL. THERE WERE MOMENTS WHEN WE DIDN’T AGREE(OPPOSITES ATTRACT YK), WHEN WORDS GOT MESSED UP(SHIT WAS MORE THAN MESSED UP) AND THINGS FELT HARD(THINGS ALMOST ENDED नॉट गोना लाइ), BUT EVEN THEN WE NEVER GAVE UP ON EACH OTHER(I’M SO THANKFUL TO YOU AND GOD FOR THAT CHANCE BABY YOU HAVE NO CLUEEEE), AND THAT CHOICE IS WHAT MAKES THIS LOVE SO REAL FOR ME(HONESTLY OUR LOVE FEELS SO UNREAL LIKE ONE YEAR OMG TOUCHWOOD-). YOU ARE MY SAFE PLACE, MY CHAOS, MY PEACE, AND MY STRENGTH ALL AT ONCE(TU MERI SABKUCH HAI MUEHEHEHE), AUR SACH MEIN TUMHARE SAATH HAR PAL THODA AUR KHOOBSURAT LAGTA HAI(TERE SATH HAR PAL KHOOBSURAT HOTA HAI THERE CANNOT BE ANY DEGREE KI KITNA HOGA BUS ITNA KEH SKTA HU KI, TERE SATH SABSE KHOOBSURAT HOTA HAI). THIS ONE YEAR IS MORE THAN JUST TIME, IT’S MEMORIES, LESSONS, AND A BOND I’LL ALWAYS BE PROUD OF(I’M PROUD OF YOU RANDOM BUT YK YOUR HUSBAND), AND IF THIS IS JUST THE BEGINNING, TOH MAIN HAR AANE WALA KAL TUMHARE SAATH BITANA CHAHTA HU(CHAHAT WAHAT SAB SIDE KAR CHIKNI TU FASS GAYI RE MERE SATH KIDHAR BHI GAYI NA TOH REHMAN DAKAIT KI- YOU GET THE POINT), BECAUSE WITH YOU EVERY ROAD FEELS WORTH IT(TERE SATH TOH MAI NARAK CHALA JAU BUT WE ARE GOOD SOUL HEAVEN JAENGE YASSSSSS FIR BHAGWAAN KO HI-FI DENGE) AND EVERY FUTURE FEELS LIKE HOME(YOU ARE MY LIFE NEERU, IF YOU GO AWAY THERE WILL BE NOTHING THERE) I LOVE YOU SO MUCH MERI JAAN THAT THESE WORDS ARE NOW AN UNDERSTATEMENT BUT THIS IS ALL I HAVE TO OFFER-❤️
+        </p>
+
+        <!-- SIGNATURE -->
+        <div style="margin-top: 40px; text-align: right; font-style: italic;">
+            <p>WITH LOVE,</p>
+
+            <p style="font-weight: bold; margin-top: 5px;">
+                TERA PATI<br>
+                ISHITV ARYA
+            </p>
+
+            <p style="margin-top: 25px; font-size: 14px; text-align: center;">
+                (WE’RE ALREADY MARRIED 🤍<br>
+                HAPPIEST ONE YEAR MARRIAGE ANNIVERSARY BABY<br>
+                MUAHHHHHHHHHHHHHHHHHHHHHHHHHHH!!!!!!!!!)
+            </p>
+        </div>
+    </div>
+</div>
+
+<script>
+function showEnvelope() {
+    document.getElementById('intro').style.display = 'none';
+    document.getElementById('envelopeScreen').style.display = 'block';
+}
+
+function showLetter() {
+    document.getElementById('letter').style.display = 'flex';
+}
+
+function showPaper(event) {
+    event.stopPropagation(); // IMPORTANT
+    document.getElementById('envelopeScreen').style.display = 'none';
+    document.getElementById('paperScreen').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
